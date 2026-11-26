@@ -1,0 +1,38 @@
+{
+  "name": "ROS 2 Humble · Go2",
+  "build": { "dockerfile": "Dockerfile", "context": "." },
+  "remoteUser": "ros",
+  "updateRemoteUserUID": true,
+  "init": true,
+  "workspaceMount": "source=${localWorkspaceFolder},target=/home/ros/${localWorkspaceFolderBasename},type=bind",
+  "workspaceFolder": "/home/ros/${localWorkspaceFolderBasename}",
+  "initializeCommand": ["bash", "${localWorkspaceFolder}/.devcontainer/prepare-x11.sh"],
+  "containerEnv": {
+    "ROS_WS": "/home/ros/${localWorkspaceFolderBasename}",
+    "DISPLAY": "${localEnv:DISPLAY}",
+    "XAUTHORITY": "/run/go2-xauth/Xauthority",
+    "QT_QPA_PLATFORM": "xcb",
+    "QT_X11_NO_MITSHM": "1",
+    "ROS_DOMAIN_ID": "43",
+    "ROS_LOCALHOST_ONLY": "1"
+  },
+  "runArgs": ["--name=ros-${localWorkspaceFolderBasename}", "--network=host", "--ipc=host"],
+  "mounts": [
+    "source=/tmp/.X11-unix,target=/tmp/.X11-unix,type=bind,readonly",
+    "source=${localEnv:HOME}/.cache/go2-humble-x11,target=/run/go2-xauth,type=bind,readonly",
+    "source=${localEnv:HOME}/bags,target=/bags,type=bind"
+  ],
+  "postCreateCommand": "mkdir -p src && rosdep update --rosdistro humble",
+  "customizations": {
+    "vscode": {
+      "extensions": ["ms-python.python", "ms-vscode.cpptools", "ms-vscode.cmake-tools", "redhat.vscode-xml", "redhat.vscode-yaml", "Ranch-Hand-Robotics.rde-ros-2"],
+      "settings": {
+        "python.analysis.extraPaths": [
+          "/opt/ros/humble/lib/python3.10/site-packages",
+          "/opt/ros/humble/local/lib/python3.10/dist-packages",
+          "/opt/unitree_msgs/local/lib/python3.10/dist-packages"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,70 @@
+fit:
+  input: bag_for_mapping
+  imu_samples: 30212
+  odom_samples: 18100
+  cloud_pairs: 117
+  matched_returns: 74775
+  static_window_total_s: 6.1450000000000005
+  median_bag_minus_header_s:
+    imu: 80.82381272315979
+    odom: 80.82382249832153
+  gyro_vector_rmse_rad_s:
+    axes_as_recorded: 0.7981596772877056
+    rotated_and_debiased: 0.030098021198278112
+  quiet_specific_force_vector_rmse_m_s2:
+    rotated: 0.24696648662174867
+    rotated_and_debiased: 0.22013139763216502
+  lidar_p95_point_residual_m: 1.4748454082341407e-07
+  imu_rotation_refit_difference_deg: 0.0
+  lever_refit_xyz_m_by_smoothing_s:
+    '0.025':
+    - 0.315823800341985
+    - 0.002245697158588189
+    - -0.08321527322064515
+    '0.05':
+    - 0.3013607259292759
+    - 0.011690334121342408
+    - -0.0531143334876226
+    '0.1':
+    - 0.2833257124652701
+    - 0.010454397432286412
+    - -0.04466605150485201
+  lever_refit_difference_m: 0.0
+  accel_dynamics_vector_rmse_m_s2:
+    zero_lever: 0.8817118367403776
+    estimated_lever: 0.5458643891998907
+held_out:
+  input: bag_for_localization
+  imu_samples: 27437
+  odom_samples: 16421
+  cloud_pairs: 106
+  matched_returns: 67072
+  static_window_total_s: 6.375
+  median_bag_minus_header_s:
+    imu: 80.82586812973022
+    odom: 80.82588362693787
+  gyro_vector_rmse_rad_s:
+    axes_as_recorded: 1.581565529445227
+    rotated_and_debiased: 0.04757687248608712
+  quiet_specific_force_vector_rmse_m_s2:
+    rotated: 0.2872033514065209
+    rotated_and_debiased: 0.2561469877013498
+  lidar_p95_point_residual_m: 1.431454578655867e-07
+  imu_rotation_refit_difference_deg: 0.1855805604441423
+  lever_refit_xyz_m_by_smoothing_s:
+    '0.025':
+    - 0.29758117213364077
+    - 0.009506376873453917
+    - -0.05125415800007899
+    '0.05':
+    - 0.2845625708494413
+    - 0.005460184886078107
+    - -0.00885365972491331
+    '0.1':
+    - 0.2850149057254031
+    - 0.01353501217665196
+    - 0.03168108216044068
+  lever_refit_difference_m: 0.04774934570765152
+  accel_dynamics_vector_rmse_m_s2:
+    zero_lever: 2.0307323651033613
+    estimated_lever: 1.581746706846248

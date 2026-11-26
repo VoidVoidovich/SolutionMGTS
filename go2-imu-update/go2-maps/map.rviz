@@ -1,0 +1,72 @@
+Panels:
+- Class: rviz_common/Displays
+  Name: Displays
+- Class: rviz_common/Time
+  Name: Time
+Visualization Manager:
+  Class: ''
+  Enabled: true
+  Global Options:
+    Background Color: 36; 40; 46
+    Fixed Frame: odom
+    Frame Rate: 30
+  Displays:
+  - Class: rviz_default_plugins/Grid
+    Name: Grid
+    Enabled: true
+    Cell Size: 1
+    Plane Cell Count: 30
+    Alpha: 0.35
+    Reference Frame: <Fixed Frame>
+  - Class: rviz_default_plugins/PointCloud2
+    Name: Go2 3D map
+    Enabled: true
+    Topic:
+      Value: /go2/map_cloud
+      Reliability Policy: Best Effort
+      Durability Policy: Volatile
+    Style: Points
+    Size (Pixels): 3
+    Decay Time: 0
+    Position Transformer: XYZ
+    Color Transformer: FlatColor
+    Color: 120; 208; 255
+  - Class: rviz_default_plugins/Pose
+    Name: Pose
+    Enabled: true
+    Topic:
+      Value: /utlidar/robot_pose
+      Reliability Policy: Best Effort
+      Durability Policy: Volatile
+    Shape: Axes
+    Axes Length: 0.45
+    Axes Radius: 0.035
+  - Class: rviz_default_plugins/TF
+    Name: TF
+    Enabled: true
+    Frame Timeout: 15
+    Marker Scale: 0.25
+    Show Arrows: true
+    Show Names: true
+    Show Axes: true
+  Tools:
+  - Class: rviz_default_plugins/MoveCamera
+  - Class: rviz_default_plugins/Select
+  - Class: rviz_default_plugins/FocusCamera
+  Name: root
+  Value: true
+  Views:
+    Current:
+      Class: rviz_default_plugins/Orbit
+      Distance: 15
+      Focal Point:
+        X: 0
+        Y: 0
+        Z: 0
+      Pitch: 0.8
+      Yaw: 0.8
+      Target Frame: <Fixed Frame>
+      Value: Orbit (rviz)
+Window Geometry:
+  Height: 800
+  Width: 1150

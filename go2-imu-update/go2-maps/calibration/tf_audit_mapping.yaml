@@ -1,0 +1,26 @@
+counts:
+  /tf_static: 1
+  /go2/map_cloud: 26
+  /utlidar/imu: 30212
+  /tf: 48328
+  /utlidar/robot_odom: 18100
+  /go2/imu_calibrated: 30207
+  checked_imu_timestamps: 30207
+  /utlidar/robot_pose: 2263
+imu_outside_odom: 5
+tf2_query_failures: 0
+max_odom_tf_position_difference_m: 0.0
+max_odom_tf_rotation_difference_rad: 5.960464477539063e-08
+source_cloud_tf_to_odom:
+  /utlidar/cloud:
+    checked: 1688
+    outside_odom: 2
+    unavailable_inside: 0
+  /utlidar/cloud_base:
+    checked: 1688
+    outside_odom: 2
+    unavailable_inside: 0
+  /utlidar/cloud_deskewed:
+    checked: 1688
+    outside_odom: 0
+    unavailable_inside: 0
